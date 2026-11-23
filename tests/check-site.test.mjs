@@ -126,8 +126,12 @@ test('hukuki taslaklar: iki dil, taslak notu, uydurma iletişim yok', () => {
     assert.match(html, /data-only="tr"/);
     assert.match(html, /data-only="en"/);
     assert.match(html, /data-i18n="draft">Taslak — hukuki inceleme bekliyor</);
-    assert.match(html, /\[iletişim e-postası\]/);
-    assert.equal(/[\w.+-]+@[\w-]+\.[\w.]+/.test(html), false, page + ': e-posta adresi olmamalı');
+    assert.match(html, /mailto:info@mypoint\.com\.tr/);
+    const emails = html.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) ?? [];
+    assert.ok(
+      emails.every((email) => email === 'info@mypoint.com.tr'),
+      page + ': yalnızca destek adresi olmalı',
+    );
   }
 });
 
