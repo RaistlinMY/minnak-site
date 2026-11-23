@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <!-- Akıllı bağlantı sayfası /a/. Davranış: /link.js. Bağlantının # parçası okunmaz. -->
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title data-i18n="link.a.pageTitle">Minnak'ı edin</title>
+    <meta name="description" content="Minnak bir odak sayacı. Sen odaklandıkça yeraltındaki karınca kolonin büyür." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FFF6E3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#24170E" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Minnak" />
+    <meta property="og:title" content="Minnak'ı edin" />
+    <meta property="og:description" content="Minnak bir odak sayacı. Sen odaklandıkça yeraltındaki karınca kolonin büyür." />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js"></script>
+    <script src="/config.js" defer></script>
+    <script src="/link.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Minnak ana sayfa" data-i18n-attr="aria-label:brand.home">Minnak</a>
+        <div class="lang-switch" role="group" aria-label="Dil" data-i18n-attr="aria-label:lang.label">
+          <button type="button" data-set-lang="tr" lang="tr" aria-pressed="true">TR<span class="visually-hidden"> Türkçe</span></button>
+          <button type="button" data-set-lang="en" lang="en" aria-pressed="false">EN<span class="visually-hidden"> English</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="link-page" data-link-kind="a">
+      <div class="wrap">
+        <h1 data-i18n="link.a.title">Minnak'ı edin</h1>
+        <p data-i18n="link.a.body">Minnak, sen odaklandıkça yeraltındaki karınca kolonisini büyüten bir odak sayacı.</p>
+        <p class="muted" data-desktop-note hidden data-i18n="link.desktop">Minnak telefonda çalışır. iPhone ya da Android telefonuna indirebilirsin.</p>
+
+        <div class="status" data-link-status role="status" aria-live="polite" hidden></div>
+        <div class="stores" data-stores hidden></div>
+
+        <!-- NOSCRIPT-MAGAZA: mağaza adresleri gelince bu blok güncellenir (site/README.md). -->
+        <noscript>
+          <div class="status">
+            <p class="status-title">Minnak yakında · <span lang="en">Minnak is coming soon</span></p>
+            <p>Minnak henüz mağazalarda değil. <span lang="en">Minnak is not in the stores yet.</span></p>
+          </div>
+          <div class="stores">
+            <span class="store is-soon"><span class="store-note">Yakında · <span lang="en">Coming soon</span></span><span class="store-name">App Store</span></span>
+            <span class="store is-soon"><span class="store-note">Yakında · <span lang="en">Coming soon</span></span><span class="store-name">Google Play</span></span>
+          </div>
+        </noscript>
+
+        <p><a href="/" data-i18n="link.home">Minnak hakkında</a></p>
+      </div>
+    </main>
+
+    <footer class="site-footer plain">
+      <div class="wrap">
+        <nav aria-label="Alt bağlantılar" data-i18n-attr="aria-label:footer.nav">
+          <ul>
+            <li><a href="/gizlilik/" data-i18n="footer.privacy">Gizlilik</a></li>
+            <li><a href="/kosullar/" data-i18n="footer.terms">Kullanım koşulları</a></li>
+          </ul>
+        </nav>
+        <p>© 2026 MyPoint Bilişim ve Danışmanlık</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title data-i18n="index.pageTitle">Minnak — odak sayacı ve karınca kolonisi</title>
+    <meta
+      name="description"
+      data-i18n-attr="content:index.metaDesc"
+      content="Minnak bir odak sayacı. Oturum tamamlandıkça yeraltındaki karınca kolonin büyür. Hesap yok, oturum sırasında reklam yok."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FFF6E3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#24170E" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://minnak.mypoint.com.tr/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Minnak" />
+    <meta property="og:title" content="Minnak — odak sayacı ve karınca kolonisi" />
+    <meta property="og:description" content="Sen odaklandıkça koloni büyür. Hesap yok, oturum sırasında reklam yok." />
+    <meta property="og:url" content="https://minnak.mypoint.com.tr/" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js"></script>
+    <script src="/config.js" defer></script>
+    <script src="/link.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Minnak ana sayfa" data-i18n-attr="aria-label:brand.home">Minnak</a>
+        <div class="lang-switch" role="group" aria-label="Dil" data-i18n-attr="aria-label:lang.label">
+          <button type="button" data-set-lang="tr" lang="tr" aria-pressed="true">TR<span class="visually-hidden"> Türkçe</span></button>
+          <button type="button" data-set-lang="en" lang="en" aria-pressed="false">EN<span class="visually-hidden"> English</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap">
+          <div>
+            <h1 id="hero-title" data-i18n="hero.title">Sen odaklandıkça koloni büyür.</h1>
+            <p class="lead" data-i18n="hero.lead">Minnak bir odak sayacı. Süreyi başlatırsın, telefonu bırakırsın; oturum tamamlanınca kraliçenin bıraktığı yumurta çatlar ve yeraltındaki koloniye yeni bir karınca katılır.</p>
+            <p class="uses" data-i18n="hero.uses">Sınava hazırlanırken, işte, okurken ya da kendi projende.</p>
+
+            <div class="stores" data-stores hidden></div>
+            <!-- NOSCRIPT-MAGAZA: mağaza adresleri gelince bu blok güncellenir (site/README.md). -->
+            <noscript>
+              <div class="stores">
+                <span class="store is-soon"><span class="store-note">Yakında</span><span class="store-name">App Store</span></span>
+                <span class="store is-soon"><span class="store-note">Yakında</span><span class="store-name">Google Play</span></span>
+              </div>
+            </noscript>
+            <p class="platforms" data-i18n="hero.platforms">iPhone ve Android için hazırlanıyor.</p>
+          </div>
+
+          <!-- KARAKTER GÖRSELİ: Minnak görseli hazır olunca bu figure yerine <img> (genişlik/yükseklik ve alt metinle) konur. -->
+          <figure class="figure-placeholder" aria-hidden="true">
+            <figcaption data-i18n="figure.placeholder">Minnak görseli burada olacak</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="soil">
+        <div class="wrap">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title" data-i18n="how.title">Nasıl işler</h2>
+            <ol class="steps measure">
+              <li>
+                <h3 data-i18n="how.1.t">Bir süre seç</h3>
+                <p data-i18n="how.1.b">25/5, 50/10 ya da kendi sürelerin. İstersen kronometreyle serbest çalışırsın.</p>
+              </li>
+              <li>
+                <h3 data-i18n="how.2.t">Odaklan</h3>
+                <p data-i18n="how.2.b">Oturum sırasında Minnak sessizdir: reklam, bildirim ya da oyun çağrısı yok.</p>
+              </li>
+              <li>
+                <h3 data-i18n="how.3.t">Koloniye dön</h3>
+                <p data-i18n="how.3.b">Yumurta çatlar, erzak kilere girer. Molada karıncalara iş verir, odaları genişletirsin.</p>
+              </li>
+            </ol>
+            <p class="aside-note" data-i18n="how.note">Koloni yalnızca odakla büyür. Oyun, kazandığını yönetmektir; çalışmadan ilerleme üretmez.</p>
+          </section>
+
+          <section aria-labelledby="promise-title">
+            <h2 id="promise-title" data-i18n="promise.title">Söz verdiklerimiz</h2>
+            <dl class="promises">
+              <div>
+                <dt data-i18n="promise.account.t">Hesap yok</dt>
+                <dd data-i18n="promise.account.b">Kayıt olmadan başlarsın. Verilerin telefonunda durur; yedeği senin iCloud ya da Google hesabına yazılır, biz göremeyiz.</dd>
+              </div>
+              <div>
+                <dt data-i18n="promise.ads.t">Oturumda reklam yok</dt>
+                <dd data-i18n="promise.ads.b">Oturum, mola ve kutlama sırasında reklam gösterilmez. Gösterilen reklamlar kişiselleştirilmemiştir.</dd>
+              </div>
+              <div>
+                <dt data-i18n="promise.money.t">İlerleme satılmaz</dt>
+                <dd data-i18n="promise.money.b">Para erzak, oda ya da kademe satın almaz. Premium reklamsızlık, görünüm ve kolaylık sunar.</dd>
+              </div>
+              <div>
+                <dt data-i18n="promise.kind.t">Minnak azarlamaz</dt>
+                <dd data-i18n="promise.kind.b">Ölüm ve kayıp yok. Yarım kalan oturumda yumurta yalnızca soğur; sonraki oturumda ısınmaya devam eder.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section aria-labelledby="together-title">
+            <h2 id="together-title" data-i18n="together.title">Birlikte odak</h2>
+            <p class="measure" data-i18n="together.b">Arkadaşlarınla bir saat ve süre seçersiniz; Minnak bir davet bağlantısı üretir. Herkes aynı saatte kendi telefonunda odaklanır. Bitince sonuç kartını paylaşırsın: kartı açan arkadaşının kolonisine senin karıncan misafir olarak gelir.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <nav aria-label="Alt bağlantılar" data-i18n-attr="aria-label:footer.nav">
+          <ul>
+            <li><a href="/gizlilik/" data-i18n="footer.privacy">Gizlilik</a></li>
+            <li><a href="/kosullar/" data-i18n="footer.terms">Kullanım koşulları</a></li>
+          </ul>
+        </nav>
+        <p data-i18n="footer.nocookie">Bu site çerez, analitik ya da izleme betiği kullanmaz.</p>
+        <p>© 2026 MyPoint Bilişim ve Danışmanlık</p>
+      </div>
+    </footer>
+  </body>
+</html>
