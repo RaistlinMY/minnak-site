@@ -2,9 +2,8 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAMID.tr.com.mypoint.minnak"],
+        "appIDs": ["2JXKB79583.tr.com.mypoint.minnak"],
         "components": [
-          { "/": "/a/*", "comment": "Uygulamayi ac / indir" },
           { "/": "/d/*", "comment": "Birlikte odak daveti" },
           { "/": "/s/*", "comment": "Sonuc karti" },
           { "/": "/k/*", "comment": "Koloni ziyareti" }

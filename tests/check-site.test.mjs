@@ -110,10 +110,10 @@ test('.well-known dosyaları', () => {
   assert.ok(statSync(aasaPath).isFile(), 'AASA klasör değil dosya olmalı');
   const aasa = JSON.parse(read(aasaPath));
   const details = aasa.applinks.details[0];
-  assert.deepEqual(details.appIDs, ['TEAMID.tr.com.mypoint.minnak']);
+  assert.deepEqual(details.appIDs, ['2JXKB79583.tr.com.mypoint.minnak']);
   assert.deepEqual(
     details.components.map((c) => c['/']),
-    ['/a/*', '/d/*', '/s/*', '/k/*'],
+    ['/d/*', '/s/*', '/k/*'],
   );
   const links = JSON.parse(read(join(SITE, '.well-known', 'assetlinks.json')));
   assert.equal(links[0].target.package_name, 'tr.com.mypoint.minnak');
