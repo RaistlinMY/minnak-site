@@ -188,3 +188,14 @@ test('kontrast (metin >= 4.5, odak halkası ve kenarlar >= 3)', () => {
   }
   if (process.argv[1]?.endsWith('check-site.test.mjs')) console.log(report.join('\n'));
 });
+
+test('destek sayfasında iki dilde iletişim ve uygulamayla eşleşen yedek adımları var', () => {
+  assert.match(read(join(SITE, 'index.html')), /href="\/destek\/"/);
+  const page = read(join(SITE, 'destek/index.html'));
+  for (const locale of ['tr', 'en']) {
+    const copy = page.split('data-only="' + locale + '"')[1]?.split('</article>')[0];
+    assert.ok(copy?.includes('href="mailto:info@mypoint.com.tr"'));
+    const { backup } = JSON.parse(read(join(SITE, '../src/i18n/locales', locale + '.json')));
+    for (const key of ['file', 'export', 'import']) assert.ok(copy.includes(backup[key]), key);
+  }
+});

@@ -9,6 +9,7 @@ paket yöneticisi, harici CDN/font, çerez ve analitik yoktur. Yalnızca HTML + 
 |---|---|
 | `index.html` | Tanıtım sayfası |
 | `a/`, `d/`, `s/`, `k/` | Akıllı bağlantılar: genel indirme, birlikte odak daveti, sonuç kartı, koloni ziyareti |
+| `destek/` | Odak, bildirim ve dosyayla yedekleme yardımı ile iletişim adresi (TR + EN) |
 | `gizlilik/`, `kosullar/` | Gizlilik politikası ve kullanım koşulları **taslakları** (TR + EN) |
 | `404.html` | Bulunamayan sayfa (GitHub Pages her derinlikte bunu sunar; bu yüzden tüm adresler `/` ile başlar) |
 | `config.js` | Mağaza kimlikleri ve adresleri — **tek yer** |
@@ -80,7 +81,8 @@ Resmî mağaza rozetleri (Apple / Google marka kurallarına uygun SVG) indirilip
 
 ### `.well-known/apple-app-site-association`
 
-- `TEAMID` yerine Apple Developer → Membership → **Team ID** (10 karakter) yazılır: `ABCDE12345.tr.com.mypoint.minnak`.
+- İmzalı iOS uygulamasının `application-identifier` değeri `2JXKB79583.tr.com.mypoint.minnak`. Takım değişirse imzalı arşivden tekrar kontrol edin.
+- Uygulama `/d/`, `/s/` ve `/k/` yollarını karşılar. Genel indirme sayfası `/a/` için uygulamada ekran yoktur. Bu adres tarayıcıda kalır.
 - Biçim iOS 13+ `components` biçimidir (Expo SDK 58'in alt sınırı bunun üstünde).
 - Uygulama tarafı (bu klasörün dışında): `app.config.ts` → `ios.associatedDomains: ["applinks:minnak.mypoint.com.tr"]`.
 
@@ -159,7 +161,7 @@ Resmî mağaza rozetleri (Apple / Google marka kurallarına uygun SVG) indirilip
 H=https://minnak.mypoint.com.tr
 
 # Sayfalar 200 dönmeli (yönlendirme yok)
-for p in / /a/ /d/ /s/ /k/ /gizlilik/ /kosullar/; do curl -s -o /dev/null -w "%{http_code} $p\n" "$H$p"; done
+for p in / /a/ /d/ /s/ /k/ /destek/ /gizlilik/ /kosullar/; do curl -s -o /dev/null -w "%{http_code} $p\n" "$H$p"; done
 
 # AASA: 200, yönlendirme yok, gövde geçerli JSON
 curl -sI "$H/.well-known/apple-app-site-association"

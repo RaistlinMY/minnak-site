@@ -11,13 +11,23 @@
   --earth-deep: #24170e;
   --earth-muted: #5a3f28;
   --amber: #f2a93b;
+  --amber-deep: #a85a00;
   --honey: #f7c873;
   --cream: #fff6e3;
   --cream-light: #fffbf2;
   --sand: #ead9b8;
   --sand-dark: #d9c3a0;
   --leaf: #6fae5a;
+  --berry: #d65a62;
+  --berry-deep: #b3303b;
+  --berry-light: #f2949a;
+  --violet: #9970ce;
+  --teal: #339d94;
   --sky: #7fbce6;
+  --colony-sky: #6fb3e8;
+  --colony-soil: #522712;
+  --colony-pill: #fff6e3e0;
+  --colony-pill-border: #6b4a2e59;
 
   /* Roller: açık tema */
   --bg: var(--cream);
